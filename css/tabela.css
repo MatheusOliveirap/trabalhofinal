@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #0b111e;
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(0, 135, 90, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(255, 204, 0, 0.08) 0px, transparent 50%);
+    color: #f8fafc;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+.app-bar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: rgba(11, 17, 30, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    z-index: 1000;
+}
+
+.app-logo {
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    background: linear-gradient(90deg, #ffcc00, #00ff87);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    display: inline-block;
+}
+
+.nav-container {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.3s ease;
+    padding: 6px 0;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #00ff87;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.page-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.table-container {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.table-title {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.table-subtitle {
+    font-size: 15px;
+    color: #94a3b8;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.01);
+}
+
+.custom-table th, 
+.custom-table td {
+    padding: 16px 20px;
+    font-size: 15px;
+}
+
+.custom-table th {
+    background-color: rgba(255, 255, 255, 0.04);
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.custom-table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    transition: all 0.2s ease;
+}
+
+.custom-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.custom-table tbody tr td:first-child {
+    font-weight: 700;
+}
+
+.custom-table tbody tr:nth-child(-n+4) td:first-child {
+    color: #00ff87;
+}
+
+.custom-table tbody tr:nth-child(n+6) td:first-child {
+    color: #ef4444;
+}
+
+.custom-table tbody tr:nth-child(-n+4):hover {
+    background-color: rgba(0, 255, 135, 0.1);
+}
+
+.custom-table tbody tr:nth-child(-n+4):hover td {
+    color: #00ff87;
+}
+
+.custom-table tbody tr:nth-child(n+6):hover {
+    background-color: rgba(239, 68, 68, 0.15);
+}
+
+.custom-table tbody tr:nth-child(n+6):hover td {
+    color: #fca5a5;
+}
+
+.custom-table tbody tr:nth-child(n+6):hover td:nth-child(2) {
+    text-decoration: line-through;
+}
+
+.custom-table tbody tr.highlight-row {
+    background-color: rgba(255, 204, 0, 0.06);
+    box-shadow: inset 4px 0 0 #ffcc00;
+}
+
+.custom-table tbody tr.highlight-row td {
+    color: #ffcc00 !important;
+    font-weight: 700;
+}
+
+.custom-table tbody tr.highlight-row:hover {
+    background-color: rgba(255, 204, 0, 0.15) !important;
+}
+
+.table-legend {
+    margin-top: 25px;
+    padding: 14px 20px;
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+}
+
+.table-legend p {
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 500;
+}
